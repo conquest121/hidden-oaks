@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidden Oaks Camper Park</title>
+<meta name="claude:search" content="Website for Hidden Oaks Camper Park, a monthly RV and camper park in Cameron, Louisiana. Opens with a photo of the park sign under an oak, then price, park map, drive times, hookups and contact buttons.">
+<meta name="description" content="Monthly RV and camper spots in Cameron, Louisiana with 50-amp hookups. $775 a month with power, water and trash included, 8 minutes from Venture Global.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&family=Vollkorn:wght@600;700&display=swap">
+<style>
+:root{
+  --bg:#f4f7f3; --panel:#e6ede5; --ink:#17332b; --soft:#4d635a; --line:#c9d5ca;
+  --board:#12402f; --cream:#f1ead0; --gold:#d9bd62; --post:#80603f; --post-dk:#65492e;
+  --sky1:#b9d6e6; --sky2:#e8f1f0; --grass1:#86a765; --grass2:#6a8d4e;
+  --lawn:#cfdfc2; --lane:#eee6d2; --road:#a9b3ad; --tree:#3f7150; --tree-dk:#315c40;
+  --slab:#c3c8c2; --gulf:#8fbccb; --land:#d9e5cf; --link:#12402f;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1c17; --panel:#172a22; --ink:#e9f0e9; --soft:#a9bcb1; --line:#2d463a;
+    --sky1:#1a3140; --sky2:#2d4a51; --grass1:#3f5b34; --grass2:#2c4426;
+    --lawn:#2b4433; --lane:#5a5444; --road:#4c5a53; --tree:#4d8560; --tree-dk:#3a694a;
+    --slab:#6a756e; --gulf:#24495a; --land:#263d2f; --link:#d9bd62;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1c17; --panel:#172a22; --ink:#e9f0e9; --soft:#a9bcb1; --line:#2d463a;
+  --sky1:#1a3140; --sky2:#2d4a51; --grass1:#3f5b34; --grass2:#2c4426;
+  --lawn:#2b4433; --lane:#5a5444; --road:#4c5a53; --tree:#4d8560; --tree-dk:#3a694a;
+  --slab:#6a756e; --gulf:#24495a; --land:#263d2f; --link:#d9bd62;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Cabin,system-ui,sans-serif}
+h1,h2,h3{font-family:Vollkorn,Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+svg{display:block;max-width:100%}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+
+.photo{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 60%}
+.pitch{padding:36px 16px 56px}
+.pitch h1{font-size:clamp(2.2rem,8.5vw,3.6rem);max-width:17ch}
+.pitch .lead{font-size:1.2rem;color:var(--soft);max-width:46ch;margin:16px 0 22px}
+.price{font-weight:600;font-size:1.15rem;margin-bottom:22px}
+.price b{font:700 2.5rem/1 Vollkorn,Georgia,serif;margin-right:6px;font-variant-numeric:lining-nums}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:5px;font-weight:700;text-decoration:none;background:var(--board);color:var(--cream);border:2px solid var(--gold)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+
+section{padding:60px 0}
+section.tint{background:var(--panel)}
+h2{font-size:clamp(1.9rem,6.5vw,2.7rem);margin-bottom:12px}
+.intro{color:var(--soft);max-width:54ch}
+.map{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.map svg{width:100%;height:auto}
+.two{display:grid;gap:28px}
+.key{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.key li{display:flex;align-items:center;gap:12px}
+.key i{flex:none;width:34px;height:15px;border-radius:3px;background:var(--board)}
+.key i.soon{background:none;border:2px dashed var(--ink)}
+
+.drives{display:grid;gap:0;margin-top:24px;border-top:1px solid var(--line)}
+.drives div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.drives strong{font-size:1.1rem}
+.drives small{display:block;font-size:.98rem;font-weight:400;color:var(--soft)}
+.drives b{font:700 1.8rem/1 Vollkorn,Georgia,serif;white-space:nowrap;font-variant-numeric:lining-nums}
+
+.facts{display:grid;gap:26px;margin:30px 0 0}
+.facts h3{font-size:1.35rem;margin-bottom:4px}
+.facts p{color:var(--soft);max-width:42ch}
+
+.end{background:var(--board);color:var(--cream)}
+.end a{color:inherit}
+.end .phone{display:inline-block;font:700 clamp(2.4rem,11vw,4rem)/1.1 Vollkorn,Georgia,serif;text-decoration:none;font-variant-numeric:lining-nums;margin:6px 0 14px;color:var(--gold)}
+.end address{font-style:normal;font-size:1.15rem;margin-bottom:24px}
+.end .btn{background:var(--gold);color:#12402f}
+.end .btn.alt{background:transparent;color:var(--cream);border-color:var(--cream)}
+.end .mail{margin-top:20px;overflow-wrap:anywhere}
+
+@media (min-width:820px){
+  .two{grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+  .two.flip>.map{order:-1}
+  .facts{grid-template-columns:1fr 1fr;gap:34px 56px}
+  section{padding:84px 0}
+  header{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+  .photo{aspect-ratio:auto;height:min(760px,88vh)}
+  header .pitch{margin:0;max-width:600px;padding:48px 24px 48px 56px}
+  .pitch h1{font-size:clamp(2.4rem,4.4vw,3.6rem)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <img class="photo" src="hidden-oaks-sign.jpg" width="1206" height="1422" alt="The Hidden Oaks Camper Park sign on the lawn under a big oak. 223 Francis Cir, Cameron, LA 70631. (337) 254-1488">
+  <div class="wrap pitch">
+    <h1>Camper spots under the oaks in Cameron</h1>
+    <p class="lead">A small, quiet park with 50-amp hookups, 8 minutes from Venture Global.</p>
+    <p class="price"><b>$775</b>a month, with power, water and trash included</p>
+    <div class="actions">
+      <a class="btn" href="tel:+13372541488">Call (337) 254-1488</a>
+      <a class="btn alt" href="sms:+13372541488?&amp;body=Hi%2C%20I%27m%20looking%20for%20a%20camper%20spot%20at%20Hidden%20Oaks.%20Move-in%20date%3A%20%20Camper%20length%3A%20%2030%20or%2050%20amp%3A%20">Text us about a spot</a>
+    </div>
+  </div>
+</header>
+
+<section class="tint" id="park">
+  <div class="wrap two">
+    <div>
+      <h2>The park</h2>
+      <p class="intro">Eight spots spread around a grassy lot, with big oaks for shade and an easy turn in off Francis Circle.</p>
+      <ul class="key">
+        <li><i></i>Spots A to D, here now</li>
+        <li><i class="soon"></i>Spots E to H, being added. E is a pull-through.</li>
+      </ul>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 410 396" role="img" aria-label="Park overview: current spots A to D up the left side, a small slab between B and C, pull-through spot E above a large concrete slab in the middle, spots F to H backing up to that slab on the right, oak trees between them, Francis Circle along the bottom and Highland Street on the right">
+        <rect width="410" height="396" style="fill:var(--lawn)"/>
+        <path d="M374 0H410V396H374ZM0 350H410V388H0Z" style="fill:var(--road)"/>
+        <path d="M122 352C122 290 132 250 132 200C132 140 134 102 176 102H376" fill="none" style="stroke:var(--lane)" stroke-width="24"/>
+        <g style="fill:var(--slab)"><rect x="190" y="128" width="72" height="112" rx="2"/><rect x="24" y="158" width="38" height="38" rx="2"/></g>
+        <g style="fill:var(--board)">
+          <rect x="24" y="50" width="76" height="28" rx="4"/><rect x="24" y="112" width="76" height="28" rx="4"/>
+          <rect x="24" y="214" width="76" height="28" rx="4"/><rect x="24" y="276" width="76" height="28" rx="4"/>
+        </g>
+        <g fill="none" style="stroke:var(--ink)" stroke-width="2" stroke-dasharray="6 4">
+          <rect x="182" y="88" width="74" height="28" rx="4"/>
+          <rect x="276" y="138" width="74" height="28" rx="4" transform="rotate(28 313 152)"/>
+          <rect x="274" y="190" width="74" height="28" rx="4" transform="rotate(28 311 204)"/>
+          <rect x="274" y="242" width="74" height="28" rx="4" transform="rotate(28 311 256)"/>
+        </g>
+        <g style="fill:var(--tree-dk)"><circle cx="178" cy="38" r="26"/><circle cx="292" cy="40" r="25"/><circle cx="178" cy="288" r="27"/><circle cx="228" cy="274" r="28"/><circle cx="274" cy="306" r="23"/></g>
+        <g style="fill:var(--tree)"><circle cx="173" cy="32" r="19"/><circle cx="287" cy="34" r="18"/><circle cx="172" cy="281" r="19"/><circle cx="222" cy="267" r="20"/><circle cx="269" cy="300" r="16"/></g>
+        <g style="fill:var(--ink);font-family:Cabin,sans-serif;font-weight:700" font-size="15" text-anchor="middle">
+          <g style="fill:var(--cream)"><text x="62" y="69">D</text><text x="62" y="131">C</text><text x="62" y="233">B</text><text x="62" y="295">A</text></g>
+          <text x="219" y="107">E</text><text x="313" y="157">F</text><text x="311" y="209">G</text><text x="311" y="261">H</text>
+          <g font-size="13" font-weight="500"><text x="226" y="176">Concrete</text><text x="226" y="192">slab</text><text x="43" y="181">Slab</text></g>
+          <text x="200" y="374">Francis Cir</text><text transform="translate(397 190) rotate(-90)">Highland St</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="drive">
+  <div class="wrap two flip">
+    <div>
+      <h2>Close to work</h2>
+      <p class="intro">One road into town, with the Gulf just to the south.</p>
+      <div class="drives">
+        <div><strong>Venture Global<small>4.6 miles</small></strong><b>8 min</b></div>
+        <div><strong>LA-14, heading north<small>32 miles</small></strong><b>37 min</b></div>
+      </div>
+    </div>
+    <div class="map">
+      <svg viewBox="0 0 410 270" role="img" aria-label="Simple map: Hidden Oaks is 8 minutes east of Venture Global along Highway 27, with the Gulf to the south">
+        <defs><symbol id="oak" viewBox="0 0 240 112">
+          <path d="M106 106C116 97 117 85 112 75C104 63 84 59 58 57L59 53C88 52 106 55 117 66C118 56 114 48 106 40L110 37C120 45 124 54 124 64C132 54 150 50 182 53L182 57C152 57 136 63 129 76C125 87 127 97 138 106Z"/>
+          <g stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-dasharray="0 8.5">
+            <ellipse cx="120" cy="15" rx="42" ry="8"/><ellipse cx="80" cy="26" rx="32" ry="7"/><ellipse cx="160" cy="26" rx="34" ry="7"/>
+            <ellipse cx="49" cy="38" rx="30" ry="7"/><ellipse cx="120" cy="33" rx="30" ry="6"/><ellipse cx="191" cy="38" rx="30" ry="7"/>
+            <ellipse cx="26" cy="50" rx="20" ry="5"/><ellipse cx="84" cy="46" rx="20" ry="5"/><ellipse cx="156" cy="46" rx="22" ry="5"/><ellipse cx="214" cy="50" rx="20" ry="5"/>
+          </g>
+          <path d="M14 54v12M22 55v20M31 55v13M42 50v22M50 48v13M74 50v14M82 50v22M90 50v11M150 50v12M158 50v22M167 50v13M190 48v14M198 50v22M209 55v13M218 55v20M227 54v12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <path d="M18 109Q120 99 222 109Q120 104 18 109Z" stroke="currentColor"/>
+        </symbol></defs>
+        <rect width="410" height="270" style="fill:var(--land)"/>
+        <path d="M0 226C60 206 110 196 180 194C270 190 340 196 410 208V270H0Z" style="fill:var(--gulf)"/>
+        <path d="M34 270C30 220 46 190 30 150C20 120 14 70 22 0H0V270Z" style="fill:var(--gulf)"/>
+        <path d="M22 78C60 92 66 112 104 110C160 108 190 84 240 86C300 88 350 90 410 92" fill="none" style="stroke:var(--road)" stroke-width="7"/>
+        <path d="M78 152C70 134 78 118 104 110C160 108 190 84 240 86C276 87 300 88 322 89" fill="none" style="stroke:var(--board)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M78 152C70 134 78 118 104 110C160 108 190 84 240 86C276 87 300 88 322 89" fill="none" style="stroke:var(--gold)" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="78" cy="154" r="9" style="fill:var(--cream);stroke:var(--board)" stroke-width="4"/>
+        <path d="M322 90C304 66 300 58 300 48A22 22 0 0 1 344 48C344 58 340 66 322 90Z" style="fill:var(--board);stroke:var(--gold)" stroke-width="2"/>
+        <use href="#oak" x="306" y="38" width="32" height="18" style="fill:var(--cream);color:var(--cream)"/>
+        <rect x="160" y="50" width="74" height="28" rx="14" style="fill:var(--board)"/>
+        <g font-family="Cabin,sans-serif" font-weight="700" font-size="16">
+          <text x="197" y="70" text-anchor="middle" style="fill:var(--cream)">8 min</text>
+          <g style="fill:var(--ink)">
+            <text x="96" y="160">Venture Global</text><text x="322" y="116" text-anchor="middle">Hidden Oaks</text>
+            <text x="230" y="240" text-anchor="middle" font-weight="500">Gulf</text><text x="386" y="82" text-anchor="middle" font-size="14">27</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <h2>At your spot</h2>
+    <div class="facts">
+      <div><h3>50-amp power</h3><p>Enough for bigger rigs running more than one AC.</p></div>
+      <div><h3>Water and sewer</h3><p>Hook up at your spot and settle in.</p></div>
+      <div><h3>Your own mailbox</h3><p>Each spot has its own lettered box out front.</p></div>
+      <div><h3>Month to month</h3><p>Stay for one job or stay longer. The lease renews each month.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AIRBNB: when the listing is live, add this next to the Call button:
+<a class="btn alt" href="YOUR-AIRBNB-LINK">Book on Airbnb</a> -->
+
+<section class="end" id="contact">
+  <div class="wrap">
+    <h2>Ask what's open</h2>
+    <p>Tell us your move-in date and the length of your camper.</p>
+    <a class="phone" href="tel:+13372541488">(337) 254-1488</a>
+    <address>223 Francis Circle, Cameron, LA 70631</address>
+    <div class="actions">
+      <a class="btn" href="sms:+13372541488?&amp;body=Hi%2C%20I%27m%20looking%20for%20a%20camper%20spot%20at%20Hidden%20Oaks.%20Move-in%20date%3A%20%20Camper%20length%3A%20%2030%20or%2050%20amp%3A%20">Text us about a spot</a>
+      <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=223+Francis+Circle+Cameron+LA+70631" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <p class="mail"><a href="mailto:conquestproperties121@gmail.com?subject=Hidden%20Oaks%20camper%20spot">conquestproperties121@gmail.com</a></p>
+  </div>
+</section>
+</body>
+</html>
