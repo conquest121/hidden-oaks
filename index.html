@@ -70,6 +70,13 @@ h2{font-size:clamp(1.9rem,6.5vw,2.7rem);margin-bottom:12px}
 .facts h3{font-size:1.35rem;margin-bottom:4px}
 .facts p{color:var(--soft);max-width:42ch}
 
+.spots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
+.spot{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:96px;padding:16px 18px;border-radius:5px;text-decoration:none;background:var(--board);color:var(--cream);border:2px solid var(--gold)}
+.spot b{font:700 1.6rem/1 Vollkorn,Georgia,serif}
+.spot small{font-size:.95rem;font-weight:600;opacity:.85}
+.spot.soon{background:transparent;color:var(--soft);border:2px dashed var(--line);opacity:.7;cursor:default}
+.note{margin-top:22px;font-weight:600}
+
 .end{background:var(--board);color:var(--cream)}
 .end a{color:inherit}
 .end .phone{display:inline-block;font:700 clamp(2.4rem,11vw,4rem)/1.1 Vollkorn,Georgia,serif;text-decoration:none;font-variant-numeric:lining-nums;margin:6px 0 14px;color:var(--gold)}
@@ -82,6 +89,7 @@ h2{font-size:clamp(1.9rem,6.5vw,2.7rem);margin-bottom:12px}
   .two{grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
   .two.flip>.map{order:-1}
   .facts{grid-template-columns:1fr 1fr;gap:34px 56px}
+  .spots{grid-template-columns:repeat(4,1fr);gap:16px}
   section{padding:84px 0}
   header{display:grid;grid-template-columns:1fr 1fr;align-items:center}
   .photo{aspect-ratio:auto;height:min(760px,88vh)}
@@ -100,6 +108,7 @@ h2{font-size:clamp(1.9rem,6.5vw,2.7rem);margin-bottom:12px}
     <p class="lead">A small, quiet park with 50-amp hookups, 8 minutes from Venture Global.</p>
     <p class="price"><b>$775</b>a month, with power, water and trash included</p>
     <div class="actions">
+      <a class="btn" href="#book">Book a spot</a>
       <a class="btn" href="tel:+13372541488">Call (337) 254-1488</a>
       <a class="btn alt" href="sms:+13372541488?&amp;body=Hi%2C%20I%27m%20looking%20for%20a%20camper%20spot%20at%20Hidden%20Oaks.%20Move-in%20date%3A%20%20Camper%20length%3A%20%2030%20or%2050%20amp%3A%20">Text us about a spot</a>
     </div>
@@ -201,8 +210,23 @@ h2{font-size:clamp(1.9rem,6.5vw,2.7rem);margin-bottom:12px}
   </div>
 </section>
 
-<!-- AIRBNB: when the listing is live, add this next to the Call button:
-<a class="btn alt" href="YOUR-AIRBNB-LINK">Book on Airbnb</a> -->
+<section id="book">
+  <div class="wrap">
+    <h2>Book a spot</h2>
+    <p class="intro">Pick a spot to see open dates and book on Airbnb. Rather talk first? Call or text and we'll set it up directly.</p>
+    <div class="spots">
+      <a class="spot" href="https://www.airbnb.com/rooms/1843921134084027416" target="_blank" rel="noopener"><b>Spot A</b><small>Book on Airbnb</small></a>
+      <a class="spot" href="https://www.airbnb.com/rooms/1843943528073483682" target="_blank" rel="noopener"><b>Spot B</b><small>Book on Airbnb</small></a>
+      <a class="spot" href="https://www.airbnb.com/rooms/1843947153292598625" target="_blank" rel="noopener"><b>Spot C</b><small>Book on Airbnb</small></a>
+      <a class="spot" href="https://www.airbnb.com/rooms/1843950331399702714" target="_blank" rel="noopener"><b>Spot D</b><small>Book on Airbnb</small></a>
+      <span class="spot soon" aria-disabled="true"><b>Spot E</b><small>Opening soon</small></span>
+      <span class="spot soon" aria-disabled="true"><b>Spot F</b><small>Opening soon</small></span>
+      <span class="spot soon" aria-disabled="true"><b>Spot G</b><small>Opening soon</small></span>
+      <span class="spot soon" aria-disabled="true"><b>Spot H</b><small>Opening soon</small></span>
+    </div>
+    <p class="note">RV spots only. Bring your own camper, no tents. 30-night minimum.</p>
+  </div>
+</section>
 
 <section class="end" id="contact">
   <div class="wrap">
